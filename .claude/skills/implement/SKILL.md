@@ -6,10 +6,10 @@ disable-model-invocation: true
 
 Implement the work described by the user in the PRD or issues.
 
-Use /tdd where possible, at pre-agreed seams.
+Use test-driven development where possible, at pre-agreed seams.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
-Once done, use /review to review the work.
+Once done, review the work against the project's standards and the spec.
 
 Commit your work to the current branch.
